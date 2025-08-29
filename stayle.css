@@ -1,0 +1,14 @@
+nav ul{
+    display: flex;
+    list-stayle: name;
+    margin-inline:0 ;
+}
+
+nav ul li a {
+    padding: 10x 15xp;
+    color:blueviolet;
+    text-decoration:none ;
+    border-radius: 15xp 0;
+}
+
+
